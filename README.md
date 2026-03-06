@@ -14,4 +14,3 @@ npm run dev
 - IDs use `crypto.randomUUID()` with a fallback.
 
 Video: https://www.youtube.com/watch?v=Rh3tobg7hEo
-Repo reference: https://github.com/WebDevSimplified/react-todo-list
